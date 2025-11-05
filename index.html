@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<title>Nelson Cakes | Kampala</title>
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css" />
+	<meta name="description" content="Mouth-watering custom cakes in Kampala by Nelson. Birthdays,cake shop near me,local cake shop in Kampala,best cake bakery in Kampala,custom cake designs Kampala,afforadable cakes near me Kampala,cake shops open now,sweets, weddings, and special events.">
+</head>
+<body>
+	<header class="site-header">
+		<div class="container nav">
+			<div class="brand">Nelson Cakes</div>
+			<nav class="main-nav">
+				<a href="#gallery">Gallery</a>
+				<a href="#services">Menu</a>
+				<a href="#testimonials">Testimonials</a>
+				<a href="#contact" class="btn btn-sm">Contact</a>
+			</nav>
+		</div>
+	</header>
+
+	<section class="hero">
+		<div class="hero-media" role="img" aria-label="Delicious cake showcase"></div>
+		<div class="container hero-content">
+			<h1>Beautiful, unforgettable cakes</h1>
+			<p>Handcrafted in Kampala — perfect for weddings, birthdays, and every sweet moment.</p>
+			<a href="#order" class="btn btn-lg">Start an Order</a>
+		</div>
+	</section>
+
+	<section id="gallery" class="section">
+		<div class="container">
+			<h2 class="section-title">Gallery</h2>
+			<p class="section-subtitle">A taste of Nelson's creations</p>
+			<div class="gallery-grid">
+				<!-- Placeholder images; replace with real photos -->
+				<img src="images/1.jpg?q=80&w=1200&auto=format&fit=crop" alt="Chocolate drip cake" data-lightbox>
+				<img src="images/8.jpg?q=80&w=1200&auto=format&fit=crop" alt="Berry cheesecake" data-lightbox>
+				<img src="images/7.jpg?q=80&w=1200&auto=format&fit=crop" alt="Floral buttercream cake" data-lightbox>
+				<img src="images/3.jpg?q=80&w=1200&auto=format&fit=crop" alt="Wedding cake" data-lightbox>
+				<img src="images/5.jpg?q=80&w=1200&auto=format&fit=crop" alt="Cupcakes" data-lightbox>
+				<img src="images/6.jpg?q=80&w=1200&auto=format&fit=crop" alt="Birthday cake" data-lightbox>
+			</div>
+		</div>
+	</section>
+
+	<section id="services" class="section alt">
+		<div class="container">
+			<h2 class="section-title">Menu & Services</h2>
+			<p class="section-subtitle">Custom flavors, fillings, and finishes</p>
+			<div class="services">
+				<div class="card">
+					<h3>Celebration Cakes</h3>
+					<p>Birthdays, graduations, and moments worth celebrating.</p>
+					<ul>
+						<li>Vanilla bean • Chocolate fudge • Red velvet</li>
+						<li>Fillings: berry compote, caramel, ganache</li>
+					</ul>
+				</div>
+				<div class="card">
+					<h3>Wedding Cakes</h3>
+					<p>Elegant tiers designed to match your style and theme.</p>
+					<ul>
+						<li>Buttercream or fondant finishes</li>
+						<li>Delivery in Kampala and surrounding areas</li>
+					</ul>
+				</div>
+				<div class="card">
+					<h3>Desserts & Cupcakes</h3>
+					<p>Mini desserts for parties and corporate events.</p>
+					<ul>
+						<li>Cupcakes, macarons, cheesecake bars</li>
+						<li>Custom colors and toppers available</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<section id="testimonials" class="section">
+		<div class="container">
+			<h2 class="section-title">What customers say</h2>
+			<div class="testimonials">
+				<blockquote class="quote">
+					<p>“Hands down the best cake in Kampala. Moist, flavorful, and gorgeous!”</p>
+					<footer>— Amina</footer>
+				</blockquote>
+				<blockquote class="quote">
+					<p>“Our wedding cake was stunning and tasted even better.”</p>
+					<footer>— Daniel & Ruth</footer>
+				</blockquote>
+				<blockquote class="quote">
+					<p>“Professional, timely, and absolutely delicious. Highly recommended.”</p>
+					<footer>— Jacob</footer>
+				</blockquote>
+			</div>
+		</div>
+	</section>
+
+	<section id="contact" class="section alt">
+		<div class="container contact">
+			<div class="contact-info">
+				<h2 class="section-title">Contact</h2>
+				<p class="section-subtitle">Kampala, Uganda</p>
+				<ul class="contact-list">
+					<li><strong>Phone:</strong> <a href="tel:+256767024153">+256 767024153</a></li>
+					<li><strong>Email:</strong> <a href="mailto:ashelycole14@gmail.com">orders@nelsoncakes.ug</a></li>
+					<li><strong>Hours:</strong> Mon–Sat, 9am–6pm</li>
+					<li><strong>Delivery:</strong> Free Deliveries Around Kampala</li>
+				</ul>
+			</div>
+			<div class="contact-form" id="order">
+				<h3>Order Inquiry</h3>
+				<form id="inquiryForm" novalidate>
+					<div class="grid">
+						<label>
+							<span>Name</span>
+							<input type="text" name="name" required />
+						</label>
+						<label>
+							<span>Email</span>
+							<input type="email" name="email" required />
+						</label>
+						<label>
+							<span>Phone</span>
+							<input type="tel" name="phone" />
+						</label>
+						<label>
+							<span>Event Date</span>
+							<input type="date" name="date" />
+						</label>
+					</div>
+					<label>
+						<span>Details</span>
+						<textarea name="details" rows="4" placeholder="Cake size, flavors,location,theme…"></textarea>
+					</label>
+					<button type="submit" class="btn btn-lg full">Send Inquiry</button>
+					<p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+				</form>
+			</div>
+		</div>
+	</section>
+
+	<footer class="site-footer">
+		<div class="container">
+			<p>© <span id="year"></span> Nelson Cakes — Kampala, Uganda</p>
+		</div>
+	</footer>
+
+	<script src="script.js"></script>
+</body>
+</html>
+
+

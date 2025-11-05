@@ -1,0 +1,70 @@
+# Nelson Cakes site content and settings
+
+brand:
+  name: "Nelson Cakes"
+  tagline: "Beautiful, unforgettable cakes"
+
+contact:
+  city: "Kampala, Uganda"
+  phone: "+256 700 000 000"
+  email: "orders@nelsoncakes.ug"
+  hours: "Mon–Sat, 9am–6pm"
+
+colors:
+  primary: "#d64c74"   # strawberry
+  primaryStrong: "#c43f67"
+  accent: "#f6c1d0"    # blush
+  background: "#fff9fb"
+  text: "#1f1a1c"
+  muted: "#6b6165"
+
+hero:
+  headline: "Beautiful, unforgettable cakes"
+  subtext: "Handcrafted in Kampala — perfect for weddings, birthdays, and every sweet moment."
+  cta: "Start an Order"
+  image: "https://images.unsplash.com/photo-1609405923567-9a99d9b0b62c?q=80&w=1920&auto=format&fit=crop"
+
+galleryImages:
+  - url: "https://images.unsplash.com/photo-1541976076758-347942db1970?q=80&w=1200&auto=format&fit=crop"
+    alt: "Chocolate drip cake"
+  - url: "https://images.unsplash.com/photo-1606313564200-e75d5e30476e?q=80&w=1200&auto=format&fit=crop"
+    alt: "Berry cheesecake"
+  - url: "https://images.unsplash.com/photo-1488476512375-c4c57f6dc08a?q=80&w=1200&auto=format&fit=crop"
+    alt: "Floral buttercream cake"
+  - url: "https://images.unsplash.com/photo-1602747079899-8f02b53b14d6?q=80&w=1200&auto=format&fit=crop"
+    alt: "Wedding cake"
+  - url: "https://images.unsplash.com/photo-1483695028939-5bb13f8648b0?q=80&w=1200&auto=format&fit=crop"
+    alt: "Cupcakes"
+  - url: "https://images.unsplash.com/photo-1511920170033-f8396924c348?q=80&w=1200&auto=format&fit=crop"
+    alt: "Birthday cake"
+
+services:
+  - title: "Celebration Cakes"
+    description: "Birthdays, graduations, and moments worth celebrating."
+    bullets:
+      - "Vanilla bean • Chocolate fudge • Red velvet"
+      - "Fillings: berry compote, caramel, ganache"
+  - title: "Wedding Cakes"
+    description: "Elegant tiers designed to match your style and theme."
+    bullets:
+      - "Buttercream or fondant finishes"
+      - "Delivery in Kampala and surrounding areas"
+  - title: "Desserts & Cupcakes"
+    description: "Mini desserts for parties and corporate events."
+    bullets:
+      - "Cupcakes, macarons, cheesecake bars"
+      - "Custom colors and toppers available"
+
+testimonials:
+  - text: "Hands down the best cake in Kampala. Moist, flavorful, and gorgeous!"
+    author: "Amina"
+  - text: "Our wedding cake was stunning and tasted even better."
+    author: "Daniel & Ruth"
+  - text: "Professional, timely, and absolutely delicious. Highly recommended."
+    author: "Jacob"
+
+notes:
+  - "Replace gallery image URLs with your own photos when ready."
+  - "Update phone and email to your real contact details."
+  - "You can tweak colors above to change the theme."
+
